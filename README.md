@@ -111,6 +111,7 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [Songbrain](https://www.songbrain.ai/analyze-suno-songs) - Analyzes a finished Suno export: upload the MP3 or WAV and get a 0-100 score with its breakdown, the strongest seconds with timestamps, BPM, key and loudness (LUFS), plus vertical clips cut around the best part. The first song is free.
 - [Cantoro](https://theaisonggenerator.com/) - Makes a gift song around one person's name on Suno's lyrics and music models: give a name and a few memories, or paste your own lyrics, and get two sung versions. The first 60 seconds of each play free; keeping the full song is $4.99, paid once, with no subscription or sign-up.
 - [GlintShow](https://www.glintshow.com/lyric-video-maker) - Turn an exported Suno song and its lyrics into a timed lyric video, vertical clips, and a Spotify Canvas. Editing and previews are free. A full release set costs $9 per song.
+- [music2prompt](https://music2prompt.app/) - Upload an MP3 or WAV and get a Suno v6 Styles prompt that describes it (genre, BPM, vocals, production, song language) together with a matching Exclude Styles list. The first analysis is free; after that, credit packs start at $4.99 with no subscription. The free Prompt Doctor rewrites an existing prompt for v6.
 
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
