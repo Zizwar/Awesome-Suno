@@ -106,6 +106,7 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [music2prompt](https://music2prompt.app/) - Upload an MP3 or WAV and get a Suno v6 Styles prompt that describes it (genre, BPM, vocals, production, song language) together with a matching Exclude Styles list. The first analysis is free; after that, credit packs start at $4.99 with no subscription. The free Prompt Doctor rewrites an existing prompt for v6.
 - [Suno Music Download](https://www.sunomusicdownload.com/) - Paste one or more public Suno share links to download the MP3 audio or MP4 video alongside synced lyrics and original style tags. Free in the browser with batch playlist support and no sign-up.
 - [Kelyx AI Lyrics Syllable Counter](https://kelyxai.com/tools/lyrics-syllable-counter) - Paste lyrics with [Verse] and [Chorus] labels and see the syllables and words in every line; lines that run longer or shorter than the same line of the first verse or chorus are flagged, so they sing evenly in Suno. Free, no sign-up, counted in the browser.
+- [Emocute Studio](https://emocutelab.com/en/studio) - Chord progression and MIDI tool for Suno users: build a progression by scale degree, edit it in a piano roll, and export MIDI, an accompaniment MP3 for Suno audio input, and a Suno prompt. Mac / Windows. Paid ($69 for Pro).
 
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
