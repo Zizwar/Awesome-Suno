@@ -109,10 +109,14 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [Emocute Studio](https://emocutelab.com/en/studio) - Chord progression and MIDI tool for Suno users: build a progression by scale degree, edit it in a piano roll, and export MIDI, an accompaniment MP3 for Suno audio input, and a Suno prompt. Mac / Windows. Paid ($69 for Pro).
 - [Echoteka](https://echoteka.ai/?ref=gh-awesome-suno) - Online mastering for finished Suno songs and home recordings. Upload an export and get a master at streaming loudness (about -14 LUFS, true peak at or under -1 dBTP) plus a before/after report that measures loudness, true peak, dynamics and stereo. A cleanup step reduces the metallic ringing and watery highs that AI generators leave in the audio. One full master a day is free with no account (MP3 320; WAV after a free sign-up); after that, one-time credits from $3 per track, no subscription.
 
+- [OHMYMV](https://ohmymv.com/suno-to-video) - Directed AI music video studio for turning full-length Suno songs (3–4 min) into coherent 1080p/24fps narrative films with consistent characters, lip-sync, 13 optical styles, and a keyframe review gate before video render. Paid one-time credit packs from $8.90 (no subscription).
+
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
 - [samuelgrupolimex-prog/suno-style-recipes](https://github.com/samuelgrupolimex-prog/suno-style-recipes) - 564 documented styles with the style prompt, BPM, weirdness and style influence for each, as a markdown table, CSV, JSON and Parquet. CC0.
 - [previtlab/suno-lyrics-skill](https://github.com/previtlab/suno-lyrics-skill) - A Claude Agent Skill (SKILL.md) for writing singable Korean lyrics together with the Suno Style, Exclude and Title fields, with genre-adaptive rules from ballad and trot to rap and K-pop. CC BY 4.0.
+
+- [shaomingchan/ohmymv-specs](https://github.com/shaomingchan/ohmymv-specs) - Open 5-dimension Optical Bible JSON schema, musical-structure shot-pacing specification (7–15s phrase-aligned windows), two-pass FFmpeg EBU R128 (`-16 LUFS`) loudness script, and 3 full-length 21:9 showcase demos. MIT.
 
 ## How to Contribute
 
