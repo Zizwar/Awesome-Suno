@@ -111,6 +111,7 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 
 - [OHMYMV](https://ohmymv.com/suno-to-video) - Directed AI music video studio for turning full-length Suno songs (3–4 min) into coherent 1080p/24fps narrative films with consistent characters, lip-sync, 13 optical styles, and a keyframe review gate before video render. Paid one-time credit packs from $8.90 (no subscription).
 - [Music AI Analyzer](https://musicaianalyzer.com/) - Free client-side Web Audio DSP tool to detect BPM, musical key, and waveform structure of reference songs directly in the browser with no sign-up, plus an [ACE Music v1 Flash Prompt Generator](https://musicaianalyzer.com/ace-music-v1-flash-prompt-generator) and Premium Style Breakdown that reverse-engineer structured style tags and section cues for Suno, Udio, and open-source AI music models.
+- [Barz Studio](https://barzvideo.com/suno-lyric-video) - Browser-based lyric video maker and audio visualizer for Suno songs: drop in an MP3/WAV export to make a 9:16 lyric video or beat-reactive waveform video, with SRT/LRC import, tap-sync, and optional AI lyric recognition. Manual editing and MP4/WebM export run locally in the browser; free 720p export with a watermark (no account needed up to 3 minutes), then a $4.99 one-time Song Pass or $9.99/month Pro for watermark-free 1080p.
 
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
