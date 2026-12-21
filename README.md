@@ -42,6 +42,7 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [musa-atlihan/sunoai-bark](https://github.com/musa-atlihan/sunoai-bark) - Docker container for suno-ai bark model
 - [EA914/Suno-AI-Prompt-Dictation](https://github.com/EA914/Suno-AI-Prompt-Dictation) - Python program that allows you to dictate a prompt and then generates songs from Suno AI based on the transcription of that prompt.
 - [TheProof68/music-ai-base](https://github.com/TheProof68/music-ai-base) - Generate music with AI (GPT system), basic version with plans to advance like suno.ai
+- [AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP) - Python MCP server for generating tracks or lyrics with Suno and retrieving the original task through a metered Ace Data Cloud API.
 
 ### TypeScript/JavaScript
 - [romanticamaj/suno-toolkits](https://github.com/romanticamaj/suno-toolkits) - Exports your own Suno workspaces as lossless WAV (48 kHz / 16-bit), with each song's style prompt, lyrics and settings saved beside it as JSON and a readable TXT. Ships as a Chrome extension ([WAV Exporter for Suno](https://chromewebstore.google.com/detail/wav-exporter-for-suno/jhaellkdpkjjhehlkbnkngmdkeahpnne)) and as a Claude Code plugin that can also batch-submit prompts. Respects the plan's download allowance. MIT.
