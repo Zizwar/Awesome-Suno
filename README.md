@@ -116,6 +116,8 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 
 - [Mixmorrow Suno mastering](https://mixmorrow.com/en/suno-mastering/) - An online mastering studio for songs made with Suno: it sets tone, dynamics and streaming loudness, or matches a reference song, and lets you compare the master with the original before downloading a WAV. It can also split a Suno song into stems.
 
+- [SunoPull](https://sunopull.com/?utm_source=github&utm_medium=awesome_suno) - Browser-based post-production suite for turning Suno and AI music tracks into human-AI co-creations: 12-stem splitter, acoustic de-shimmer humanizer, browser vocal overdub, Suno to MIDI converter, free song quality/AI analyzer, and zero-upload Ed25519 + RFC 3161 authorship proof.
+
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
 - [samuelgrupolimex-prog/suno-style-recipes](https://github.com/samuelgrupolimex-prog/suno-style-recipes) - 564 documented styles with the style prompt, BPM, weirdness and style influence for each, as a markdown table, CSV, JSON and Parquet. CC0.
@@ -123,6 +125,8 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 
 - [shaomingchan/ohmymv-specs](https://github.com/shaomingchan/ohmymv-specs) - Open 5-dimension Optical Bible JSON schema, musical-structure shot-pacing specification (7–15s phrase-aligned windows), two-pass FFmpeg EBU R128 (`-16 LUFS`) loudness script, and 3 full-length 21:9 showcase demos. MIT.
 - [hokchoi/ace-music-v1-flash-prompt-cookbook](https://github.com/hokchoi/ace-music-v1-flash-prompt-cookbook) - Open-source prompt architecture cookbook and ready-to-run templates (synthwave, gothic J-rock, lo-fi Rhodes, and CLI examples) covering Suno, Udio, ACE Music v1 Flash, and other open-source AI music models. MIT.
+
+- [cherryyan1987/sunopull-provenance-benchmark](https://github.com/cherryyan1987/sunopull-provenance-benchmark) - Open 52-track acoustic and provenance benchmark dataset documenting clipping rates, shimmer reduction, and cryptographic authorship manifests ([Zenodo DOI 10.5281/zenodo.25472052](https://zenodo.org/records/25472052)).
 
 ## How to Contribute
 
