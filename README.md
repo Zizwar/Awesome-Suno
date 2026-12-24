@@ -118,6 +118,8 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 
 - [SunoPull](https://sunopull.com/?utm_source=github&utm_medium=awesome_suno) - Browser-based post-production suite for turning Suno and AI music tracks into human-AI co-creations: 12-stem splitter, acoustic de-shimmer humanizer, browser vocal overdub, Suno to MIDI converter, free song quality/AI analyzer, and zero-upload Ed25519 + RFC 3161 authorship proof.
 
+- [MartLLM](https://martllm.com/models/suno/suno-v6?ref=agent:awesome-suno) - Pay-per-use API for Suno models: make a song from a prompt with Suno V6, then extend, cover, restyle or remaster it, split it into stems or vocals, export WAV or turn it into a music video. One API key over REST, or as tools in Claude, ChatGPT, Cursor and other MCP clients through its MCP server. Every request can be priced for free before it runs, and a failed request costs nothing. Prepaid credit, no subscription.
+
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
 - [samuelgrupolimex-prog/suno-style-recipes](https://github.com/samuelgrupolimex-prog/suno-style-recipes) - 564 documented styles with the style prompt, BPM, weirdness and style influence for each, as a markdown table, CSV, JSON and Parquet. CC0.
