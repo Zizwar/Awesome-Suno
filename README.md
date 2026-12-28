@@ -61,6 +61,8 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [Zizwar/sunoma](https://github.com/Zizwar/sunoma) - Livestream trend music from Suno AI to YouTube
 - [minsixhao/SunoAi](https://github.com/minsixhao/SunoAi) - SunoAi interface
 - [Zizwar/suno-deno](https://github.com/Zizwar/suno-deno) - Suno-Deno is a library for interacting with the Suno AI music generation service, designed for Deno
+- [pixelmodrecords-design/suno-collab-catalog](https://github.com/pixelmodrecords-design/suno-collab-catalog) - Tampermonkey userscript and static catalog page to browse, filter and track Suno community collabs by bounty, deadline and favorites, with all data staying in your browser, MIT licensed.
+- [pixelmodrecords-design/suno-workspace-manager](https://github.com/pixelmodrecords-design/suno-workspace-manager) - Tampermonkey userscript to list, sort, move, trash and restore songs across Suno workspaces, including the vanished My Workspace, running in your own Suno session with no credentials, MIT licensed.
 
 ### Go
 - [wengchaoxi/one-suno-api](https://github.com/wengchaoxi/one-suno-api) - A unified, high-performance Suno API gateway built in Go. It aggregates multiple third-party API providers behind a single interface, offers weighted round-robin load balancing, and Docker deployment. Ideal for developers building scalable applications on top of Suno.
