@@ -124,6 +124,7 @@ Suno AI is revolutionizing the music industry with its advanced AI-powered music
 - [Desunofier](https://www.instasong.co/tools/desunofier) - Free browser tool that tames the shimmer and harsh sibilance on Suno exports. Pick light, medium or strong and A/B against the original before downloading. Processing runs on your device, so the file is never uploaded. No sign-up.
 - [MidiSplit](https://www.midisplit.com/suno-to-midi) - A web tool designed to turn Suno exports into editable MIDI stems, with a free 20-second preview.
 - [GenMagic Music Video Maker](https://genmagic.co/ai-music-video-generator/suno?utm_source=awesome-suno&utm_medium=listing&utm_campaign=song-video) - Turns an exported Suno song into a music video for all of it, with every cut on the beat and optional lip-sync. Six pictures of your own video are free and need no account; the whole video is paid once at a price shown before you start, with no subscription.
+- [AIMV](https://aimv.gg/tools/suno) - Free, no-signup archive of 159 Suno AI music videos with artist credits, tool/model breakdowns, and production notes backed by an open YAML catalog ([aimvgg/awesome-ai-music-videos](https://github.com/aimvgg/awesome-ai-music-videos)).
 - 
 ## Additional Resources
 - [develephant/suno-songtags](https://github.com/develephant/suno-songtags) - Collected song tags for helping steer Suno AI.
